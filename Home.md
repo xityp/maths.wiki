@@ -1,26 +1,20 @@
-1.a与p互素；互相不含因子；                                     
-2.a可表示为
-<img src="https://user-images.githubusercontent.com/30803543/235299911-9176a6bd-bb50-4432-8fd3-3646df9de8b3.png" width="120" height="25">, 
-  <img src="https://user-images.githubusercontent.com/30803543/235305488-7091155b-6fe0-499b-9f3e-c18c0b56fc9b.png" width="120" height="25">
+1. a与p互素；互相不含因子；                                     
+2. a可表示为<img src="https://user-images.githubusercontent.com/30803543/235299911-9176a6bd-bb50-4432-8fd3-3646df9de8b3.png" width="100" height="20">, 1. <img src="https://user-images.githubusercontent.com/30803543/235305488-7091155b-6fe0-499b-9f3e-c18c0b56fc9b.png" width="100" height="20">
 的值只由x决定，所以只考虑小于p的整数即可;                       
-3.模p后，取值范围0～p-1;             
-4.因为p与a互素，不能取到0，所以取值范围1～p-1;        
-5.0次幂等于1，从0到p-1次幂是p个数，超出取值范围p-1，所以必然存在一个点出现2次；             
-6.假定这个点第一次出现是m次幂，第二次出现是m+n次幂，因为出现两次，   
-  <img src="https://user-images.githubusercontent.com/30803543/235305661-acbc8892-cd97-4c2c-a3ff-38383c19d07c.png" width="320" height="150">
+3. 模p后，取值范围0～p-1;             
+4. 因为p与a互素，不能取到0，所以取值范围1～p-1;        
+5. 0次幂等于1，从0到p-1次幂是p个数，超出取值范围p-1，所以必然存在一个点出现2次；             
+6. 假定这个点第一次出现是m次幂，第二次出现是m+n次幂，因为出现两次，   
+    > <img src="https://user-images.githubusercontent.com/30803543/235305661-acbc8892-cd97-4c2c-a3ff-38383c19d07c.png" width="300" height="140">
 
 因为模1出现相同位置，
 因为是模p同余类，在m次幂之后又经过n次幂回到m同余的点；
 
-  <img src="https://user-images.githubusercontent.com/30803543/235305737-fcd7f8f2-34c8-45fd-8688-ca60d6d5ad0b.png" width="720" height="25">
+  <img src="https://user-images.githubusercontent.com/30803543/235305737-fcd7f8f2-34c8-45fd-8688-ca60d6d5ad0b.png" width="720" height="20">
 
-if 
-![image](https://user-images.githubusercontent.com/30803543/235305774-b39c2624-04ed-492b-80c9-4ab54fac5ad4.png)
- ， 
-![image](https://user-images.githubusercontent.com/30803543/235305782-1fd53560-9316-4bde-aec5-cfdc961c7197.png)
- 的幂次方也等于![image](https://user-images.githubusercontent.com/30803543/235305796-b8b6fb5b-d371-4163-808f-140111d4cd40.png);
+if m + n >= p - 1，m + n - (p-1) 的幂次方也等于![image](https://user-images.githubusercontent.com/30803543/235307496-bb69bc8a-3364-46df-b2c4-8da43b1cfaf6.png);
  
-![image](https://user-images.githubusercontent.com/30803543/235305806-aa6b3a9f-9343-4047-beea-ada6424a270f.png)
+![image](https://user-images.githubusercontent.com/30803543/235307504-35a1bda1-6b2c-4300-a750-da03a234406e.png)
 必然小于m；
 同理，m-（m+n-(p-1)）模p也等于1；
 
