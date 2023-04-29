@@ -23,14 +23,21 @@ if
 ![image](https://user-images.githubusercontent.com/30803543/235305806-aa6b3a9f-9343-4047-beea-ada6424a270f.png)
 必然小于m；
 同理，m-（m+n-(p-1)）模p也等于1；
-                                                                                                                                                      
-![image](https://user-images.githubusercontent.com/30803543/235307228-d347c37d-ae1e-4e5b-8d64-1bbfc4078907.png)
+
+![image](https://user-images.githubusercontent.com/30803543/235307283-27043df2-ee30-4bc1-acd3-48ebdf085dce.png)
+
+
+依此类推，最终m和n 最大公约数 k的位置也是单位；
+所以：
+![image](https://user-images.githubusercontent.com/30803543/235307304-daade15a-a8af-405b-b0ea-c67ffa823e3b.png)
 
 
 
 
+推论1：
+其他等于1的位置，只可能出现在p-1的等分点处；
 
-
+推论2:模p同余类群是循环群
 
 
 
